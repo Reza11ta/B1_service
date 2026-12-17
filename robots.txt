@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reza11ta.github.io/B1_service/sitemap.xml
