@@ -9,3 +9,10 @@ The images in this folder are illustrative stock photos used under their respect
 - Vazirmatn variable font — https://github.com/rastikerdar/vazirmatn (SIL Open Font License 1.1; license text in `../fonts/OFL.txt`)
 
 Brand names are used only to describe the workshop's specialization. No official brand logos are included.
+
+## Brand logos used in the brands section
+
+- Hyundai wordmark: `Hyundai Motor Company logo.svg` via Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Hyundai_Motor_Company_logo.svg
+- Kia wordmark: `KIA logo3.svg` via Wikimedia Commons — https://commons.wikimedia.org/wiki/File:KIA_logo3.svg
+
+Fownix, Exeed, Lucano, Modiran Vehicle and Max Motor are represented by clean typographic wordmarks, not imitation logos.

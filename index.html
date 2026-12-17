@@ -192,7 +192,7 @@
       <div class="shell hero__inner">
         <div class="hero__content">
           <p class="hero__eyebrow"><span aria-hidden="true"></span> تعمیرگاه تخصصی خودرو در اصفهان</p>
-          <h1 id="hero-title">تخصص، دقت<br><span class="hero__highlight">و اطمینان</span><br>در تعمیر خودرو</h1>
+          <h1 id="hero-title"><span>تخصص، دقت</span> <span class="hero__highlight">و اطمینان</span> <span>در تعمیر خودرو</span></h1>
           <p class="hero__lead">مرکز تخصصی تعمیر و عیب‌یابی خودروهای هیوندای، کیا، فونیکس و سایر برندهای تخصصی</p>
           <div class="hero__actions">
             <a class="btn btn--primary" href="#appointment">
@@ -212,9 +212,12 @@
           </ul>
         </div>
       </div>
-      <div class="hero__caption">
+      <div class="hero__caption" lang="fa" dir="rtl">
         <span class="hero__caption-index" lang="en" dir="ltr">B1 / SPECIALIZED</span>
-        <p><strong>تمرکز تخصصی</strong>هیوندای · کیا · فونیکس · اگزید · لوکانو · مدیران خودرو · مکث موتور</p>
+        <p class="hero__caption-title">تمرکز تخصصی</p>
+        <ul class="hero__brands" aria-label="برندهای تخصصی B1_service">
+          <li>هیوندای</li><li>کیا</li><li>فونیکس</li><li>اگزید</li><li>لوکانو</li><li>مدیران خودرو</li><li>مکث موتور</li>
+        </ul>
       </div>
     </section>
 
@@ -273,34 +276,41 @@
           <p class="section-head__desc">تمرکز B1_service بر خودروهایی است که در ادامه می‌بینید؛ خودروهایی که شناخت فنی دقیق، مسیر عیب‌یابی و تعمیر را مطمئن‌تر می‌کند.</p>
         </header>
 
-        <div class="brands__grid">
-          <article class="brand-card brand-card--hyundai" data-reveal>
-            <div class="brand-card__top"><span class="brand-card__num">۰۱</span><span class="brand-card__initial" aria-hidden="true" lang="en" dir="ltr">H</span></div>
-            <div class="brand-card__body"><h3>هیوندای</h3><p lang="en" dir="ltr">HYUNDAI</p></div>
+        <div class="brands__wall" role="list">
+          <article class="brand-tile brand-tile--hyundai" role="listitem" data-reveal>
+            <div class="brand-tile__top"><span class="brand-tile__num">۰۱</span><span class="brand-tile__line" aria-hidden="true"></span></div>
+            <div class="brand-tile__mark"><img src="assets/images/brands/hyundai.svg" alt="لوگوی هیوندای" width="180" height="23" loading="lazy" decoding="async"></div>
+            <div class="brand-tile__name"><h3>هیوندای</h3><span lang="en" dir="ltr">HYUNDAI</span></div>
           </article>
-          <article class="brand-card brand-card--kia" data-reveal>
-            <div class="brand-card__top"><span class="brand-card__num">۰۲</span><span class="brand-card__initial" aria-hidden="true" lang="en" dir="ltr">K</span></div>
-            <div class="brand-card__body"><h3>کیا</h3><p lang="en" dir="ltr">KIA</p></div>
+          <article class="brand-tile brand-tile--kia" role="listitem" data-reveal>
+            <div class="brand-tile__top"><span class="brand-tile__num">۰۲</span><span class="brand-tile__line" aria-hidden="true"></span></div>
+            <div class="brand-tile__mark"><img src="assets/images/brands/kia.svg" alt="لوگوی کیا" width="128" height="32" loading="lazy" decoding="async"></div>
+            <div class="brand-tile__name"><h3>کیا</h3><span lang="en" dir="ltr">KIA</span></div>
           </article>
-          <article class="brand-card brand-card--fownix" data-reveal>
-            <div class="brand-card__top"><span class="brand-card__num">۰۳</span><span class="brand-card__initial" aria-hidden="true" lang="en" dir="ltr">F</span></div>
-            <div class="brand-card__body"><h3>فونیکس</h3><p lang="en" dir="ltr">FOWNIX</p></div>
+          <article class="brand-tile brand-tile--fownix" role="listitem" data-reveal>
+            <div class="brand-tile__top"><span class="brand-tile__num">۰۳</span><span class="brand-tile__line" aria-hidden="true"></span></div>
+            <div class="brand-tile__mark"><span class="brand-word brand-word--fownix" lang="en" dir="ltr">FOWNIX</span></div>
+            <div class="brand-tile__name"><h3>فونیکس</h3><span lang="en" dir="ltr">FOWNIX</span></div>
           </article>
-          <article class="brand-card brand-card--exeed" data-reveal>
-            <div class="brand-card__top"><span class="brand-card__num">۰۴</span><span class="brand-card__initial" aria-hidden="true" lang="en" dir="ltr">E</span></div>
-            <div class="brand-card__body"><h3>اگزید</h3><p lang="en" dir="ltr">EXEED</p></div>
+          <article class="brand-tile brand-tile--exeed" role="listitem" data-reveal>
+            <div class="brand-tile__top"><span class="brand-tile__num">۰۴</span><span class="brand-tile__line" aria-hidden="true"></span></div>
+            <div class="brand-tile__mark"><span class="brand-word brand-word--exeed" lang="en" dir="ltr">EXEED</span></div>
+            <div class="brand-tile__name"><h3>اگزید</h3><span lang="en" dir="ltr">EXEED</span></div>
           </article>
-          <article class="brand-card brand-card--lucano" data-reveal>
-            <div class="brand-card__top"><span class="brand-card__num">۰۵</span><span class="brand-card__initial" aria-hidden="true" lang="en" dir="ltr">L</span></div>
-            <div class="brand-card__body"><h3>لوکانو</h3><p lang="en" dir="ltr">LUCANO</p></div>
+          <article class="brand-tile brand-tile--lucano" role="listitem" data-reveal>
+            <div class="brand-tile__top"><span class="brand-tile__num">۰۵</span><span class="brand-tile__line" aria-hidden="true"></span></div>
+            <div class="brand-tile__mark"><span class="brand-word brand-word--lucano" lang="en" dir="ltr">LUCANO</span></div>
+            <div class="brand-tile__name"><h3>لوکانو</h3><span lang="en" dir="ltr">LUCANO</span></div>
           </article>
-          <article class="brand-card brand-card--modiran" data-reveal>
-            <div class="brand-card__top"><span class="brand-card__num">۰۶</span><span class="brand-card__initial" aria-hidden="true" lang="en" dir="ltr">M</span></div>
-            <div class="brand-card__body"><h3>مدیران خودرو</h3><p lang="en" dir="ltr">MODIRAN VEHICLE</p></div>
+          <article class="brand-tile brand-tile--modiran" role="listitem" data-reveal>
+            <div class="brand-tile__top"><span class="brand-tile__num">۰۶</span><span class="brand-tile__line" aria-hidden="true"></span></div>
+            <div class="brand-tile__mark"><span class="brand-word brand-word--modiran" lang="en" dir="ltr"><b>MODIRAN</b><i>VEHICLE</i></span></div>
+            <div class="brand-tile__name"><h3>مدیران خودرو</h3><span lang="en" dir="ltr">MODIRAN VEHICLE</span></div>
           </article>
-          <article class="brand-card brand-card--max" data-reveal>
-            <div class="brand-card__top"><span class="brand-card__num">۰۷</span><span class="brand-card__initial" aria-hidden="true" lang="en" dir="ltr">M</span></div>
-            <div class="brand-card__body"><h3>مکث موتور</h3><p lang="en" dir="ltr">MAX MOTOR</p></div>
+          <article class="brand-tile brand-tile--max" role="listitem" data-reveal>
+            <div class="brand-tile__top"><span class="brand-tile__num">۰۷</span><span class="brand-tile__line" aria-hidden="true"></span></div>
+            <div class="brand-tile__mark"><span class="brand-word brand-word--max" lang="en" dir="ltr"><b>MAX</b><i>MOTOR</i></span></div>
+            <div class="brand-tile__name"><h3>مکث موتور</h3><span lang="en" dir="ltr">MAX MOTOR</span></div>
           </article>
         </div>
         <p class="brands__note" data-reveal>نام برندها صرفاً برای معرفی محدوده خدمات تخصصی استفاده شده و نشان‌دهنده نمایندگی رسمی نیست.</p>

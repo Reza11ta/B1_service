@@ -13,13 +13,26 @@
   var header = document.getElementById('site-header');
   var mobileCallBar = document.querySelector('.mobile-call-bar');
   var scrollTicking = false;
+  var scrolledState = null;
+  var callBarState = null;
 
   function updateHeader() {
-    if (!header) return;
-    header.classList.toggle('is-scrolled', window.scrollY > 24);
-    if (mobileCallBar) {
-      mobileCallBar.classList.toggle('is-visible', window.scrollY > Math.min(window.innerHeight * 0.7, 520));
+    if (header) {
+      var isScrolled = window.scrollY > 24;
+      if (isScrolled !== scrolledState) {
+        scrolledState = isScrolled;
+        header.classList.toggle('is-scrolled', isScrolled);
+      }
     }
+
+    if (mobileCallBar) {
+      var showCallBar = window.scrollY > Math.min(window.innerHeight * 0.7, 520);
+      if (showCallBar !== callBarState) {
+        callBarState = showCallBar;
+        mobileCallBar.classList.toggle('is-visible', showCallBar);
+      }
+    }
+
     scrollTicking = false;
   }
 
